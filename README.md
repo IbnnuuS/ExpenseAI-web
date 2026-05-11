@@ -34,7 +34,7 @@ Sebelum memulai, pastikan Anda telah memiliki:
 ## Instalasi
 
 1. Clone repositori ini:
-   git clone https://github.com/IbnnuuS/ExpenseAI.git
+   git clone
 
 2. Masuk ke direktori proyek:
    cd ExpenseAI/web
